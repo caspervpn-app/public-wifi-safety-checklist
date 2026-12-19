@@ -6,7 +6,7 @@ Written by the team at CasperVPN. We make a VPN app for iPhone, iPad and Android
 
 ## The five checks
 
-1. **Confirm the exact network name with staff.** Anyone can name a hotspot after a cafe or an airport. Fake networks often copy a real name with one letter changed.
+1. **Confirm the exact network name with staff.** Anyone can name a hotspot after a cafe or an airport. Fake networks often copy a real name with one letter changed, or use the exact same name. If you see two open networks with the same name, the one with the strongest signal proves nothing: it may just be the closest laptop.
 2. **Turn off auto-join for that network.** Otherwise your phone reconnects on its own next time, even if the network is not the one you trusted.
 3. **Keep the private Wi-Fi address setting on.** It stops the network from tracking your phone by one fixed address.
 4. **Never type an email or banking password into a Wi-Fi sign-in page.** If a page asks for one, leave. A real sign-in page asks for a room number, a ticket code or just a tap.
@@ -25,4 +25,4 @@ A VPN is not on this list on purpose. These checks reduce the chance of joining 
 
 Longer guides with the same advice: https://caspervpn.com/blog
 
-Corrections welcome: open an issue. Last checked 28 November 2026.
+Corrections welcome: open an issue. Last checked 19 December 2026.
