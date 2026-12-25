@@ -2,7 +2,7 @@
 
 Five checks before you join Wi-Fi in a mall, hotel, airport or cafe. They take about two minutes and need no extra app.
 
-Written by the team at CasperVPN. We make a VPN app for iPhone, iPad and Android; this checklist names no product and asks for nothing. Use any part of it, with or without credit.
+Written by the team at CasperVPN. We make a VPN app for iPhone, iPad, Android, Windows, Mac and Linux, plus a Chrome extension; this checklist names no product and asks for nothing. Use any part of it, with or without credit.
 
 ## The five checks
 
