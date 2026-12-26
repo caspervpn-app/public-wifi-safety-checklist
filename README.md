@@ -21,8 +21,12 @@ Written by the team at CasperVPN. We make a VPN app for iPhone, iPad, Android, W
 
 A VPN is not on this list on purpose. These checks reduce the chance of joining a fake network; they do not make an open network private. For banking, mobile data is safer than an open network you do not control.
 
+## On a friend's phone hotspot
+
+A phone hotspot is a safer bet than open public Wi-Fi: it has a password and fewer strangers share it. The owner's phone shows that you are connected and how much data you use (Apple: https://support.apple.com/en-us/111785, Android: https://support.google.com/android/answer/9059108). A standard iPhone or Android hotspot does not show the owner a list of the sites you visit. A laptop or travel router acting as the hotspot can, and so can the owner's mobile provider. Your data counts against their plan, so pause big downloads and app updates.
+
 ## More
 
 Longer guides with the same advice: https://caspervpn.com/blog
 
-Corrections welcome: open an issue. Last checked 19 December 2026.
+Corrections welcome: open an issue. Last checked 26 December 2026.
